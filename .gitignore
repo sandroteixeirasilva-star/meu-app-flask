@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+flask.log*
+app.db
+.DS_Store
